@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Railway Reservation System</title>
+    <link rel="stylesheet" href="styles.css">
+    <form action="book_ticket.php" method="post">
+    </form>
+    
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="logo.jpg" alt="Railway reservation" class="logo">
+            </div>
+            <h1>Railway Reservation System</h1>
+            <nav class="navbar">
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+                <ul class="nav-list" id="nav-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="sample.html">Book Tickets</a></li>
+                    <li><a href="#schedule">Train Schedule</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#faq">FAQs</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    
+    <section id="home" class="hero">
+        <div class="home">
+            <h2>Welcome to Railway Reservation System</h2><br>
+            <p>Book your train tickets easily and securely with us!</p>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about">
+            <h2>About Us</h2>
+             <section class="about-content">
+                <t><p1>Welcome to the Railway Reservation System.Our goal is to provide a seamless and efficient way for passengers to book train tickets online</p1><br>
+                <p1>If you have any questions, please feel free to contact us:</p1></t>
+                <address>
+                    <b><p2>Email: support@railwayreservation.com</p2></b><br>
+                    <b><p2>Phone: +123-456-7890</p2></b>
+                </address>
+            </section>
+        </div><br>
+
+    </section>
+
+    <section id="book" class="booking">
+        <div class="booking">
+            <b><h1>Booking ticket</h1></b>
+            <form action="book_ticket.php" method="post">
+                
+                <label for="from">From:</label>
+                <input type="text" id="from" name="from" placeholder="Departure station" required>
+
+                <label for="to">To:</label>
+                <input type="text" id="to" name="to" placeholder="Destination station" required>
+
+                <label for="date">Date:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="class">Class:</label>
+                <select id="class" name="class" required>
+                    <option value="economy">Economy</option>
+                    <option value="business">Business</option>
+                </select>
+
+                <button type="submit">Search Trains</button>
+            </form>
+        </div>
+    </section>
+   
+
+    
+    <section id="schedule">
+
+   
+        <div class="container1">
+            <h2>Train Schedule</h2><tb></tb>
+            <div style="overflow-x: auto;">
+          
+            <table>
+                <thead>
+                    <tr>
+                        <th>Train Number</th>
+                        <th>Departure</th>
+                        <th>Arrival</th>
+                        <th>From</th>
+                        <th>To</th>
+                        <th>Days of Operation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>06:00 AM</td>
+                        <td>08:00 AM</td>
+                        <td>City A</td>
+                        <td>City B</td>
+                        <td>Mon-Sun</td>
+                    </tr>
+                    <tr>
+                        <td>102</td>
+                        <td>09:00 AM</td>
+                        <td>11:00 AM</td>
+                        <td>City B</td>
+                        <td>City C</td>
+                        <td>Mon-Fri</td>
+                    </tr>
+                    <tr>
+                        <td>103</td>
+                        <td>12:00 PM</td>
+                        <td>02:00 PM</td>
+                        <td>City A</td>
+                        <td>City C</td>
+                        <td>Sat-Sun</td>
+                    </tr>
+                    <!-- Add more rows as needed -->
+                </tbody>
+            </table>
+        </div></div></section>
+    
+
+
+        <section id="services" class="services">
+            <h1>Services</h1>
+            <div class="services-container">
+                <div class="service">
+                    <img src="service1-removebg-preview (1).png" alt="Service 1">
+                    <h2>Online Ticket Booking</h2>
+                    <p>Wide range of options</p>
+                    <a href="#" class="btn">Learn More</a>
+                    <div class="learn-more-content">
+                        <p>Our online ticket booking system offers a seamless experience for users to book train tickets for various routes. You can easily choose your departure and arrival stations, travel date, and class.</p>
+                    </div>
+                </div>
+                <div class="service">
+                    <img src="service2-removebg-preview.png" alt="Service 2">
+                    <h2>Seat Availability Check</h2>
+                    <p>Customization options</p>
+                    <a href="#" class="btn">Learn More</a>
+                    <div class="learn-more-content">
+                        <p>Check the availability of seats for your desired train and class, ensuring you get the most accurate information before proceeding with the booking.</p>
+                    </div>
+                </div>
+                <div class="service">
+                    <img src="service3-removebg-preview.png" alt="Service 3">
+                    <h2>Special Packages</h2>
+                    <p>Premium accommodations</p>
+                    <a href="#" class="btn">Learn More</a>
+                    <div class="learn-more-content">
+                        <p>We offer special packages for those who prefer premium accommodations, ensuring a comfortable and luxurious travel experience.</p>
+                    </div>
+                </div>
+                <div class="service">
+                    <img src="service4-removebg-preview.png" alt="Service 4">
+                    <h2>Customer Support 24/7</h2>
+                    <p>User-friendly interface</p>
+                    <a href="#" class="btn">Learn More</a>
+                    <div class="learn-more-content">
+                        <p>Our customer support is available 24/7 to assist you with any inquiries or issues you may encounter. We are dedicated to making your experience seamless and stress-free.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="offers" class="offers">
+            <h2 style="text-align: center;">Special Offers</h2>
+            <div class="offer-cards">
+                <div class="offer">
+                    <h3>20% Off on Round Trips</h3>
+                    <p>Enjoy a discount on booking a round trip this season!</p>
+                </div>
+                <div class="offer">
+                    <h3>Early Bird Discount</h3>
+                    <p>Book tickets 30 days in advance and get 15% off.</p>
+                </div>
+            </div>
+        </section>
+    
+        <section id="faq" class="faq">
+            <h2 style="text-align: center;">Frequently Asked Questions</h2>
+            <div class="faq-item">
+                <h3>How do I book a ticket?</h3>
+                <p class="answer">Click on "Book Tickets" and fill in the required details.</p>
+            </div>
+            <div class="faq-item">
+                <h3>What is the cancellation policy?</h3>
+                <p class="answer">Tickets can be canceled up to 24 hours before departure with a 90% refund.</p>
+            </div>
+        </section>
+    
+        <section id="contact" class="contact">
+            <h2 style="text-align: center;">Contact Us</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+                
+                <label for="message">Message:</label>
+                <textarea id="message" rows="5" required></textarea>
+                
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+        
+
+    
+</body>
+<script>
+    // Toggle FAQ Answers
+document.querySelectorAll('.faq-item h3').forEach(item => {
+    item.addEventListener('click', () => {
+        const answer = item.nextElementSibling;
+        answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+    });
+});
+
+// Contact Form Submission Placeholder
+document.querySelector('.contact form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    alert('Thank you for contacting us! We will get back to you soon.');
+});
+
+    // JavaScript to toggle the menu
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navList = document.getElementById('nav-list');
+
+    mobileMenu.addEventListener('click', () => {
+        navList.classList.toggle('active');
+    });
+    // Add this JavaScript code to handle the "Learn More" click action
+document.querySelectorAll('.service .btn').forEach(button => {
+    button.addEventListener('click', (event) => {
+        const service = event.target.closest('.service');
+        // Toggle the active class to show/hide the additional content
+        service.classList.toggle('active');
+        
+        // Change the button text based on the visibility of the content
+        const learnMoreButton = service.querySelector('.btn');
+        if (service.classList.contains('active')) {
+            learnMoreButton.textContent = 'Show Less'; // Change to "Show Less" when content is visible
+        } else {
+            learnMoreButton.textContent = 'Learn More'; // Reset to "Learn More" when content is hidden
+        }
+    });
+});
+
+
+
+</script>
+
+
+    <footer>
+        <div class="foot">
+            <p>&copy; 2024 Railway Reservation System. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
+
